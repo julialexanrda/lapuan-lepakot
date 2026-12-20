@@ -32,6 +32,11 @@ header {
   flex-direction: column;
   align-items: center;
   gap: 0.75rem;
+  position: relative;
+  overflow: hidden;
+}
+.header-maila {
+  display: none;
 }
 
 .site-logo {
@@ -273,5 +278,23 @@ footer {
 
   .card-list {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header-maila {
+    display: block;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    height: 110px;
+    pointer-events: none; /* Estää mailan häiritsemisen navigoinnin kanssa */
+  }
+  .maila-vasen {
+    left: 2rem;
+    transform: translateY(-50%) rotate(-15deg);
+  }
+  .maila-oikea {
+    right: 2rem;
+    transform: translateY(-50%) scaleX(-1) rotate(15deg);
   }
 }
