@@ -1,0 +1,264 @@
+:root {
+  --text: #12343b;
+  --bg: #eef6f4;
+  --accent: #e8742a;
+  --white: #ffffff;
+  --border: #c6dcd7;
+  --error: #b3261e;
+  --success: #1b5e20;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Ylätunniste ja navigointi */
+header {
+  background-color: var(--text);
+  color: var(--white);
+  padding: 1rem;
+}
+
+.site-logo {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--white);
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px; /* Hanskaystävällinen kosketusalue */
+  padding: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  text-align: center;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--accent);
+  color: var(--white);
+  outline: 2px solid var(--white);
+}
+
+nav a[aria-current="page"] {
+  background-color: var(--accent);
+  color: var(--white);
+}
+
+/* Pääsisältö */
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-top: 0;
+  border-bottom: 4px solid var(--accent);
+  padding-bottom: 0.35rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-top: 1.5rem;
+}
+
+/* Kortit otteluille ja ajoille */
+.card-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background-color: var(--white);
+  border: 2px solid var(--border);
+  border-left: 6px solid var(--text);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.card.highlight {
+  border-left-color: var(--accent);
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--accent);
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+}
+
+.score {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin: 0.25rem 0;
+}
+
+/* Painikkeet */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--accent);
+  color: var(--white);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--text);
+  outline: 2px solid var(--accent);
+}
+
+/* Lomake */
+form {
+  background-color: var(--white);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.65rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--white);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--accent);
+  outline: 2px solid rgba(232, 116, 42, 0.35);
+}
+
+.error-text {
+  color: var(--error);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+  min-height: 1.1em;
+}
+
+.form-status {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  display: none;
+}
+
+.form-status.success {
+  display: block;
+  background-color: #e6f4ea;
+  border: 2px solid var(--success);
+  color: var(--success);
+}
+
+.form-status.error {
+  display: block;
+  background-color: #fce8e6;
+  border: 2px solid var(--error);
+  color: var(--error);
+}
+
+/* Alatunniste */
+footer {
+  background-color: var(--text);
+  color: var(--white);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+}
+
+/* Leveämmät näytöt */
+@media (min-width: 700px) {
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+
+  .site-logo {
+    margin-bottom: 0;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  nav a {
+    padding: 0.5rem 1rem;
+  }
+
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
