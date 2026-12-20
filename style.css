@@ -31,6 +31,7 @@ header {
 }
 
 .site-logo {
+  text-align: center;
   display: block;
   font-size: 1.5rem;
   font-weight: 800;
@@ -231,9 +232,11 @@ footer {
   background-color: var(--text);
   color: var(--white);
   text-align: center;
-  padding: 1rem;
-  margin-top: 2rem;
-  font-size: 0.95rem;
+  width: 100%;
+  max-width: none;
+  padding: 0.65rem 1rem;
+  margin: 1.5rem 0 0 0;
+  font-size: 0.9rem;
 }
 
 /* Leveämmät näytöt */
