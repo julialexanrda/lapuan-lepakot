@@ -241,7 +241,7 @@ footer {
   header {
     display: flex;
     flex-direction: column; /* Tämä laittaa logon ylös ja navigoinnin sen alle */
-    align-items: column; /* Keskittää */
+    align-items: column; /* Keskittää */ 
     padding: 1.5rem 2rem;
   }
 
