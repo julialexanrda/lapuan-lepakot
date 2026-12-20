@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lapuan Lepakot – Tulevat ottelut</title>
+  <title>Lapuan Lepakot – Etusivu</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header> 
+  <header>
     <a href="index.html" class="site-logo">Lapuan Lepakot</a>
     <nav aria-label="Päänavigointi">
       <ul>
-        <li><a href="index.html" aria-current="page">Tulevat ottelut</a></li>
+        <li><a href="index.html" aria-current="page">Etusivu</a></li>
+        <li><a href="tulevat.html">Tulevat ottelut</a></li>
         <li><a href="tulokset.html">Tulokset</a></li>
         <li><a href="harjoitukset.html">Harjoitusajat</a></li>
         <li><a href="mukaan.html">Tule mukaan</a></li>
@@ -20,46 +21,38 @@
   </header>
 
   <main>
-    <h1>Tulevat ottelut</h1>
-    <p>Lapuan Lepakot ry:n tulevat pelit yhdestä paikasta. Tervetuloa kannustamaan hallille!</p>
+    <section class="card highlight">
+      <span class="badge">Lapuan Lepakot ry</span>
+      <h1>Salibandya vapaaehtoisvoimin Lapualla</h1>
+      <p>
+        Tervetuloa Lapuan Lepakoiden sivuille. Meillä pelaavat juniorit sekä miesten ja naisten joukkueet.
+        Täältä löydät kerralla tulevat ottelut, menneet tulokset, harjoitusvuorot ja ilmoittautumis lomake.
+    
+      </p>
+      <p>
+        <a href="tulevat.html" class="btn">Katso tulevat ottelut</a>
+        <a href="mukaan.html" class="btn">Kokeiluharjoitukseen</a>
+      </p>
+    </section>
 
+    <h2>Pikalinkit ja ajankohtaista</h2>
     <div class="card-list">
-      <article class="card highlight">
+      <article class="card">
         <span class="badge">Seuraava kotipeli</span>
-        <h2>Miehet: Lepakot – Kurikan Kepit</h2>
-        <p><strong>Aika:</strong> La 9.1.2027 klo 15.00</p>
-        <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
+        <h3>Miehet: Lepakot – Kurikan Kepit</h3>
+        <p>La 9.1.2027 klo 16.00, Lapuan Urheilutalo.</p>
       </article>
 
       <article class="card">
-        <span class="badge">Juniorit U14</span>
-        <h2>Lapuan Lepakot – Seinäjoen Maila</h2>
-        <p><strong>Aika:</strong> Su 10.1.2027 klo 12.30</p>
-        <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
-      </article>
-
-      <article class="card">
-        <span class="badge">Naiset</span>
-        <h2>Vaasan Virta – Lapuan Lepakot</h2>
-        <p><strong>Aika:</strong> La 16.1.2027 klo 14.00</p>
-        <p><strong>Paikka:</strong> OP Arena, Vaasa</p>
-      </article>
-
-      <article class="card">
-        <span class="badge">Juniorit U10</span>
-        <h2>Turnauspäivä: Lepakot &amp; naapuriseurat</h2>
-        <p><strong>Aika:</strong> Su 17.1.2027 klo 10.00–14.00</p>
-        <p><strong>Paikka:</strong> Keskuskoulun sali, Lapua</p>
+        <span class="badge">Uusille pelaajille</span>
+        <h3>Ilmainen kokeiluharjoitus</h3>
+        <p>Sisäpelikengät ja juomapullo mukaan – lainamailan saat hallilta.</p>
       </article>
     </div>
-
-    <p style="margin-top: 1.5rem;">
-      <a href="mukaan.html" class="btn">Ilmoittaudu ilmaiseen kokeiluharjoitukseen</a>
-    </p>
   </main>
 
   <footer>
     <p>&copy; 2026 Lapuan Lepakot ry – Salibandyseura vapaaehtoisvoimin</p>
   </footer>
-</body> 
+</body>
 </html>
