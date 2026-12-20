@@ -286,7 +286,7 @@ footer {
     top: 50%;
     transform: translateY(-50%);
     width: auto;
-    height: 140px;
+    height: 120px;
     capacity: 0.2; /* Hieman läpinäkyvä, jotta se ei häiritse liikaa */
     filter: saturate(0.8); /* Vähentää värejä hieman, jotta se ei ole liian kirkas */
     pointer-events: none; /* Estää mailan häiritsemisen navigoinnin kanssa */
@@ -299,6 +299,6 @@ footer {
   }
   .maila-oikea {
     right: 2rem;
-    transform: translateY(-50%) scaleX(-1) rotate(15deg);
+    transform: translateY(-50%) scaleX(-1) rotate(-15deg);
   }
 }
