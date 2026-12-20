@@ -240,8 +240,8 @@ footer {
 @media (min-width: 700px) {
   header {
     display: flex;
-    align-items: column; /* Tämä laittaa logon ylös ja navigoinnin sen alle */
-    justify-content: center; /* Keskittää molemmat (vaihda flex-start, jos haluat vasempaan reunaan) */
+    flex-direction: column; /* Tämä laittaa logon ylös ja navigoinnin sen alle */
+    align-items: column; /* Keskittää */
     padding: 1.5rem 2rem;
   }
 
