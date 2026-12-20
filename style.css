@@ -286,7 +286,9 @@ footer {
     top: 50%;
     transform: translateY(-50%);
     width: auto;
-    height: 110px;
+    height: 140px;
+    capacity: 0.55; /* Hieman läpinäkyvä, jotta se ei häiritse liikaa */
+    filter: saturate(0.8); /* Vähentää värejä hieman, jotta se ei ole liian kirkas */
     pointer-events: none; /* Estää mailan häiritsemisen navigoinnin kanssa */
   }
   .maila-vasen {
