@@ -240,17 +240,20 @@ footer {
 @media (min-width: 700px) {
   header {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 2rem;
+    align-items: column; /* Tämä laittaa logon ylös ja navigoinnin sen alle */
+    justify-content: center; /* Keskittää molemmat (vaihda flex-start, jos haluat vasempaan reunaan) */
+    padding: 1.5rem 2rem;
   }
 
   .site-logo {
-    margin-bottom: 0;
+    margin-bottom: 1rem; /* Antaa tilaa logon ja navigoinnin väliin */
+    font-size: 2rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
   }
 
   nav ul {
     display: flex;
+    flex-wrap: wrap; /* Estää linkkien katkeamisen, jos näyttö kapenee */
+    justify-content: center;
     gap: 0.75rem;
   }
 
