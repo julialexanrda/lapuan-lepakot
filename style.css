@@ -37,10 +37,10 @@ header {
 .site-logo {
   text-align: center;
   display: block;
-  font-family: impact, "arial black", system-ui, sans-serif;
-  font-size: 2.5rem;
-  font-weight: 900;
-  letter-spacing: 0.06px;
+  font-family: "trebuchet ms", "segoe ui", Arial, sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 0.08px;
   line-height: 1.1;
   color: var(--white);
   text-decoration: none;
@@ -240,9 +240,9 @@ footer {
   text-align: center;
   width: 100%;
   max-width: none;
-  padding: 0.35rem 1rem;
+  padding: 0.6rem 1rem;
   margin: 1rem 0 0 0;
-  font-size: 0.5rem;
+  font-size: 0.8rem;
   line-height: 1.2;
 }
 
@@ -257,7 +257,7 @@ footer {
 
   .site-logo {
     margin-bottom: 1rem; /* Antaa tilaa logon ja navigoinnin väliin */
-    font-size: 3.5rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
+    font-size: 3rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
   }
 
   nav ul {
