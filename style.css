@@ -43,9 +43,9 @@ header {
   text-align: center;
   display: block;
   font-family: "trebuchet ms", "segoe ui", Arial, sans-serif;
-  font-size: 2.2rem;
+  font-size: 2rem;
   font-weight: 800;
-  letter-spacing: 0.08px;
+  letter-spacing: 0.06px;
   line-height: 1.1;
   color: var(--white);
   text-decoration: none;
@@ -262,7 +262,7 @@ footer {
 
   .site-logo {
     margin-bottom: 1rem; /* Antaa tilaa logon ja navigoinnin väliin */
-    font-size: 3rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
+    font-size: 2.5rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
   }
 
   nav ul {
@@ -287,10 +287,12 @@ footer {
     transform: translateY(-50%);
     width: auto;
     height: 140px;
-    capacity: 0.55; /* Hieman läpinäkyvä, jotta se ei häiritse liikaa */
+    capacity: 0.2; /* Hieman läpinäkyvä, jotta se ei häiritse liikaa */
     filter: saturate(0.8); /* Vähentää värejä hieman, jotta se ei ole liian kirkas */
     pointer-events: none; /* Estää mailan häiritsemisen navigoinnin kanssa */
+    z-index: 1;
   }
+
   .maila-vasen {
     left: 2rem;
     transform: translateY(-50%) rotate(-15deg);
