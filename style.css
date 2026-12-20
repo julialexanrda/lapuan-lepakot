@@ -39,8 +39,9 @@ header {
   display: block;
   font-family: impact, "arial black", system-ui, sans-serif;
   font-size: 2.5rem;
-  font-weight: 800;
-  letter-spacing: 0.5px;
+  font-weight: 900;
+  letter-spacing: 0.06px;
+  line-height: 1.1;
   color: var(--white);
   text-decoration: none;
   margin-bottom: 0.75rem;
@@ -239,9 +240,10 @@ footer {
   text-align: center;
   width: 100%;
   max-width: none;
-  padding: 0.5rem 0.8rem;
-  margin: 1.5rem 0 0 0;
+  padding: 0.35rem 1rem;
+  margin: 1rem 0 0 0;
   font-size: 0.5rem;
+  line-height: 1.2;
 }
 
 /* Leveämmät näytöt */
@@ -249,7 +251,7 @@ footer {
   header {
     display: flex;
     flex-direction: column; /* Tämä laittaa logon ylös ja navigoinnin sen alle */
-    align-items: column; /* Keskittää */ 
+    align-items: center; /* Keskittää */ 
     padding: 1.5rem 2rem;
   }
 
