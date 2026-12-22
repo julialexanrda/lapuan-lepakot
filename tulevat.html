@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lapuan Lepakot – Tulevat ottelut</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header> 
@@ -25,29 +29,36 @@
     <h1>Tulevat ottelut</h1>
     <p>Lapuan Lepakot ry:n tulevat pelit yhdestä paikasta. Tervetuloa kannustamaan hallille!</p>
 
+    <div class="filters" role="group" aria-label="Suodata otteluita">
+      <button type="button" class="filter-btn active" data-filter="all">Kaikki</button>
+      <button type="button" class="filter-btn" data-filter="miehet">Miehet</button>
+      <button type="button" class="filter-btn" data-filter="naiset">Naiset</button>
+      <button type="button" class="filter-btn" data-filter="juniorit">Juniorit</button>
+    </div>
+
     <div class="card-list">
-      <article class="card highlight">
+      <article class="card" data-team="miehet">
         <span class="badge">Seuraava kotipeli</span>
         <h2>Miehet: Lepakot – Kurikan Kepit</h2>
         <p><strong>Aika:</strong> La 9.1.2027 klo 15.00</p>
         <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
       </article>
 
-      <article class="card">
+      <article class="card" data-team="juniorit">
         <span class="badge">Juniorit U14</span>
         <h2>Lapuan Lepakot – Seinäjoen Maila</h2>
         <p><strong>Aika:</strong> Su 10.1.2027 klo 12.30</p>
         <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
       </article>
 
-      <article class="card">
+      <article class="card" data-team="naiset">
         <span class="badge">Naiset</span>
         <h2>Vaasan Virta – Lapuan Lepakot</h2>
         <p><strong>Aika:</strong> La 16.1.2027 klo 14.00</p>
         <p><strong>Paikka:</strong> OP Arena, Vaasa</p>
       </article>
 
-      <article class="card">
+      <article class="card" data-team="juniorit">
         <span class="badge">Juniorit U10</span>
         <h2>Turnauspäivä: Lepakot &amp; naapuriseurat</h2>
         <p><strong>Aika:</strong> Su 17.1.2027 klo 10.00–14.00</p>

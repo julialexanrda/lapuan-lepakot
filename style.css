@@ -25,31 +25,44 @@ body {
 
 /* Ylätunniste ja navigointi */
 header {
-  background-color: var(--text);
-  color: var(--white);
-  padding: 1rem;
+  padding: 0;
+  margin: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.75rem;
   position: relative;
   overflow: hidden;
-}
-.header-maila {
-  display: none;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  gap: 0;
 }
 
+header nav {
+  width: 100%;
+  max-width: none;
+  background-color: var(--text);
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+
 .site-logo {
+  width: 100%;
+  background-color: var(--bg);
   text-align: center;
   display: block;
-  font-family: "trebuchet ms", "segoe ui", Arial, sans-serif;
-  font-size: 2rem;
+  font-family: "Zen Kaku Gothic New", "segoe ui", Arial, sans-serif;
+  font-size: 3rem;
   font-weight: 800;
   letter-spacing: 0.06px;
-  line-height: 1.1;
-  color: var(--white);
+  line-height: 1.2;
+  color: var(--text);
   text-decoration: none;
-  margin-bottom: 0.75rem;
+  margin: 0;
+  padding: 1rem 2rem;
+  box-sizing: border-box;
 }
 
 nav ul {
@@ -66,32 +79,59 @@ nav a {
   align-items: center;
   justify-content: center;
   min-height: 48px; /* Hanskaystävällinen kosketusalue */
-  padding: 0.5rem;
-  background-color: rgba(255, 255, 255, 0.12);
+  padding: 0.6rem;
+  background-color: var(--accent);
   color: var(--white);
   text-decoration: none;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 10px;
   text-align: center;
 }
 
 nav a:hover,
 nav a:focus {
   background-color: var(--accent);
-  color: var(--white);
-  outline: 2px solid var(--white);
+  color: var(--text);
+  outline: 2px solid var(--text);
 }
 
 nav a[aria-current="page"] {
   background-color: var(--accent);
+  color: var(--text);
+}
+
+/*suodatin*/
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  background-color: var(--bg);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--text);
   color: var(--white);
+  border-color: var(--text);
 }
 
 /* Pääsisältö */
 main {
   flex: 1;
   width: 100%;
-  max-width: 900px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 1.25rem 1rem;
 }
@@ -238,6 +278,59 @@ textarea:focus {
   color: var(--error);
 }
 
+/* Kalenteri */
+.schedule-calendar {
+  margin-top: 2rem;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.day-col {
+  background-color: var(--white);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.day-col h3 {
+  margin: 0;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--border);
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.session-slot {
+  background-color: var(--bg);
+  border-left: 4px solid var(--text);
+  border-radius: 6px;
+  padding: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.9rem;
+}
+
+.session-slot .badge {
+  align-self: flex-start;
+  margin-bottom: 0.15rem;
+  font-size: 0.75rem;
+}
+
+.empty-day {
+  margin: 0;
+  color: var(--border);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
 /* Alatunniste */
 footer {
   background-color: var(--text);
@@ -245,7 +338,7 @@ footer {
   text-align: center;
   width: 100%;
   max-width: none;
-  padding: 0.6rem 1rem;
+  padding: 0.5rem 1rem;
   margin: 1rem 0 0 0;
   font-size: 0.8rem;
   line-height: 1.2;
@@ -257,19 +350,18 @@ footer {
     display: flex;
     flex-direction: column; /* Tämä laittaa logon ylös ja navigoinnin sen alle */
     align-items: center; /* Keskittää */ 
-    padding: 1.5rem 2rem;
+    padding: 0;
   }
 
   .site-logo {
-    margin-bottom: 1rem; /* Antaa tilaa logon ja navigoinnin väliin */
-    font-size: 2.5rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
+    font-size: 3rem; /* Tekee otsikosta hieman näyttävämmän tietokoneella */
   }
 
   nav ul {
     display: flex;
     flex-wrap: wrap; /* Estää linkkien katkeamisen, jos näyttö kapenee */
     justify-content: center;
-    gap: 0.75rem;
+    gap: 1rem;
   }
 
   nav a {
@@ -277,28 +369,14 @@ footer {
   }
 
   .card-list {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
-  .header-maila {
-    display: block;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: auto;
-    height: 120px;
-    capacity: 0.2; /* Hieman läpinäkyvä, jotta se ei häiritse liikaa */
-    filter: saturate(0.8); /* Vähentää värejä hieman, jotta se ei ole liian kirkas */
-    pointer-events: none; /* Estää mailan häiritsemisen navigoinnin kanssa */
-    z-index: 1;
+  .card-list--4col {
+    grid-template-columns: repeat(4, 1fr);
   }
 
-  .maila-vasen {
-    left: 2rem;
-    transform: translateY(-50%) rotate(-15deg);
-  }
-  .maila-oikea {
-    right: 2rem;
-    transform: translateY(-50%) scaleX(-1) rotate(-15deg);
+  .calendar-grid {
+    grid-template-columns: repeat(5, 1fr); /* Ma–Pe rinnakkain */
   }
 }

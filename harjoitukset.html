@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lapuan Lepakot – Harjoitusajat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +15,7 @@
     <nav aria-label="Päänavigointi">
       <ul>
         <li><a href="index.html">Etusivu</a></li>
-        <li><a href="index.html">Tulevat ottelut</a></li>
+        <li><a href="tulevat.html">Tulevat ottelut</a></li>
         <li><a href="tulokset.html">Tulokset</a></li>
         <li><a href="harjoitukset.html" aria-current="page">Harjoitusajat</a></li>
         <li><a href="mukaan.html">Tule mukaan</a></li>
@@ -20,38 +23,70 @@
     </nav>
   </header>
 
-  <main>
+<main>
     <h1>Harjoitusajat</h1>
     <p>Viikoittaiset vakiovuorot kaudella 2026–2027. Tule paikalle 15 minuuttia ennen vuoron alkua.</p>
+    <section class="schedule-calendar" aria-label="Viikkokalenteri">
 
-    <div class="card-list">
-      <article class="card">
-        <span class="badge">Juniorit U10</span>
-        <h2>Tiistai &amp; Torstai</h2>
-        <p><strong>Aika:</strong> klo 17.00–18.15</p>
-        <p><strong>Paikka:</strong> Keskuskoulun sali</p>
-      </article>
+      <div class="calendar-grid">
+        <div class="day-col">
+          <h3>Maanantai</h3>
+          <div class="session-slot" data-team="juniorit-u14">
+            <span class="badge">Juniorit U14</span>
+            <strong>17.30–19.00</strong>
+            <span>Lapuan Urheilutalo</span>
+          </div>
+          <div class="session-slot" data-team="miehet">
+            <span class="badge">Miehet</span>
+            <strong>20.00–21.30</strong>
+            <span>Lapuan Urheilutalo</span>
+          </div>
+        </div>
 
-      <article class="card">
-        <span class="badge">Juniorit U14</span>
-        <h2>Maanantai &amp; Keskiviikko</h2>
-        <p><strong>Aika:</strong> klo 17.30–19.00</p>
-        <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
-      </article>
+        <div class="day-col">
+          <h3>Tiistai</h3>
+          <div class="session-slot" data-team="juniorit-u10">
+            <span class="badge">Juniorit U10</span>
+            <strong>17.00–18.15</strong>
+            <span>Keskuskoulun sali</span>
+          </div>
+          <div class="session-slot" data-team="naiset">
+            <span class="badge">Naiset</span>
+            <strong>18.30–20.00</strong>
+            <span>Lapuan Urheilutalo</span>
+          </div>
+        </div>
 
-      <article class="card">
-        <span class="badge">Naiset</span>
-        <h2>Tiistai &amp; Torstai</h2>
-        <p><strong>Aika:</strong> klo 18.30–20.00</p>
-        <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
-      </article>
+        <div class="day-col">
+          <h3>Keskiviikko</h3>
+          <div class="session-slot" data-team="juniorit-u14">
+            <span class="badge">Juniorit U14</span>
+            <strong>17.30–19.00</strong>
+            <span>Lapuan Urheilutalo</span>
+          </div>
+        </div>
 
-      <article class="card highlight">
-        <span class="badge">Miehet</span>
-        <h2>Maanantai &amp; Torstai</h2>
-        <p><strong>Aika:</strong> klo 20.00–21.30</p>
-        <p><strong>Paikka:</strong> Lapuan Urheilutalo</p>
-      </article>
+        <div class="day-col">
+          <h3>Torstai</h3>
+          <div class="session-slot" data-team="juniorit-u10">
+            <span class="badge">Juniorit U10</span>
+            <strong>17.00–18.15</strong>
+            <span>Keskuskoulun sali</span>
+          </div>
+          <div class="session-slot" data-team="miehet">
+            <span class="badge">Miehet</span>
+            <strong>20.00–21.30</strong>
+            <span>Lapuan Urheilutalo</span>
+          </div>
+        </div>
+
+        <div class="day-col">
+          <h3>Perjantai</h3>
+          <p class="empty-day">Ei vakiovuoroja</p>
+        </div>
+      </div>
+    </section>
+
     </div>
     <p style="margin-top: 1rem;">Huom! Harjoitusvuorot voivat muuttua kauden aikana. Seuraa ajankohtaisia tiedotteita seuran <a href="index.html">etusivulta</a>.</p>
       <a href="mukaan.html" class="btn">Ilmoittaudu ilmaiseen kokeiluharjoitukseen</a>

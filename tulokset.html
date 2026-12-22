@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lapuan Lepakot – Tulokset</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -24,29 +28,36 @@
     <h1>Menneet tulokset</h1>
     <p>Seuran viimeisimpien otteluiden lopputulokset.</p>
 
+    <div class="filters" role="group" aria-label="Suodata otteluita">
+      <button type="button" class="filter-btn active" data-filter="all">Kaikki</button>
+      <button type="button" class="filter-btn" data-filter="miehet">Miehet</button>
+      <button type="button" class="filter-btn" data-filter="naiset">Naiset</button>
+      <button type="button" class="filter-btn" data-filter="juniorit">Juniorit</button>
+    </div>
+
     <div class="card-list">
-      <article class="card highlight">
+      <article class="card" data-team="miehet">
         <span class="badge">Miehet</span>
         <h2>Lepakot – Kauhavan Kipinä</h2>
         <p class="score">6 – 4</p>
         <p><strong>Päivä:</strong> 12.12.2026 | Lapuan Urheilutalo</p>
       </article>
 
-      <article class="card">
+      <article class="card" data-team="naiset">
         <span class="badge">Naiset</span>
         <h2>Lepakot – Alavuden Aalto</h2>
         <p class="score">3 – 3</p>
         <p><strong>Päivä:</strong> 5.12.2026 | Lapuan Urheilutalo</p>
       </article>
 
-      <article class="card">
+      <article class="card" data-team="juniorit">
         <span class="badge">Juniorit U14</span>
         <h2>Ilmajoen Iskut – Lepakot</h2>
         <p class="score">2 – 5</p>
         <p><strong>Päivä:</strong> 29.11.2026 | Ilmajoki-halli</p>
       </article>
 
-      <article class="card">
+      <article class="card" data-team="juniorit">
         <span class="badge">Juniorit U10</span>
         <h2>Lepakot – Seinäjoen Maila</h2>
         <p class="score">7 – 4</p>
